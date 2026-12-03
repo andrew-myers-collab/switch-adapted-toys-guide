@@ -2,6 +2,8 @@
 
 # Switch-adapted toys guide
 
+[![ci](https://github.com/andrew-myers-collab/switch-adapted-toys-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/switch-adapted-toys-guide/actions/workflows/ci.yml)
+
 Many children cannot press the small switch on a battery toy. This repository holds a step-by-step guide, a parts list, and an event runbook. They show how to add a 3.5 mm switch jack to a toy that runs on one to three AA or AAA cells, so any assistive switch can run the toy. A Python linter checks the documents. The guide is for volunteers at a community build event, with soldering skill from none to basic.
 
 ## 30-second start
