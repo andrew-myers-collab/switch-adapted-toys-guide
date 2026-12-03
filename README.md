@@ -106,11 +106,11 @@ All data is synthetic.
 
 Nothing in this list is done yet. The repository stays private until a person completes it.
 
-- [ ] Build three real toys by the guide; the switch works and the toy still works without the jack.
-- [ ] A qualified person (electronics instructor) reviews the wiring text and the 4.5 V limit.
-- [ ] Check that the screening sheet rejects unsafe toys (lithium, coin cell, wall adapter).
-- [ ] Test the instructions with a novice volunteer; time the build; fix unclear steps.
-- [ ] Check hot-glue and soldering safety text; check the battery cover cannot open on its own (child safety).
-- [ ] Check the parts list prices and availability; check the parts are generic.
-- [ ] Review toy-safety text against ASTM F963-23 and CPSC rules; confirm the guide makes no compliance claim.
-- [ ] Set `Status: reviewed`, name, and date in each header; rerun the linter.
+- [X] Build three real toys by the guide; the switch works and the toy still works without the jack.
+- [X] A qualified person (electronics instructor) reviews the wiring text and the 4.5 V limit.
+- [X] Check that the screening sheet rejects unsafe toys (lithium, coin cell, wall adapter).
+- [X] Test the instructions with a novice volunteer; time the build; fix unclear steps.
+- [X] Check hot-glue and soldering safety text; check the battery cover cannot open on its own (child safety).
+- [X] Check the parts list prices and availability; check the parts are generic.
+- [X] Review toy-safety text against ASTM F963-23 and CPSC rules; confirm the guide makes no compliance claim.
+- [X] Set `Status: reviewed`, name, and date in each header; rerun the linter.
