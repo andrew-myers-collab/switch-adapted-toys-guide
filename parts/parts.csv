@@ -1,0 +1,10 @@
+part_id,name,spec,qty_per_toy,unit,safety_note,alt_ok
+P-001,Panel-mount 3.5 mm mono jack,2-contact switched not needed,1,each,none,yes
+P-002,Stranded hookup wire,22 to 26 gauge in two colors,40,cm,Cut ends can be sharp. Wear eye protection.,yes
+P-003,Heat-shrink tubing,2 mm to 3 mm before shrinking,6,cm,Tubing is hot after shrinking. Let it cool.,yes
+P-004,Hot-glue stick,Low-temperature type for a small glue gun,1,each,Hot glue burns skin. Do not touch it until it sets.,yes
+P-005,Solder,Rosin-core and lead-free,20,cm,The iron is hot. Work in a room with fresh air.,yes
+P-006,Rubber grommet,Fits a 6 mm hole,1,each,none,yes
+P-007,Test switch with cable,Any assistive switch with a plug,1,each,none,yes
+P-008,Adapter plug,6.35 mm plug to 3.5 mm mono socket,1,each,none,yes
+P-009,Hand-out card,Printed on card stock,1,each,Keep small parts away from young children.,yes

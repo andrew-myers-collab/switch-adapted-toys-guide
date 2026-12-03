@@ -1,0 +1,13 @@
+# Brand and vendor names that must not appear in the documents.
+# One name per line. These are made-up placeholders.
+# A maintainer can add real names in a local copy. Do not publish them.
+ExampleBrand
+SampleToyCo
+AcmeToys
+DemoBrand
+FakeVendor
+TestMart
+PlaceholderCorp
+MockElectronics
+NoSuchBrand
+ImaginaryToys
