@@ -101,3 +101,16 @@ files=1 findings=1 errors=1 warnings=0
 - A person must do the human checks in the spec before this repository goes public: build three real toys, get a review from an electronics instructor, test the screening sheet, test with a novice volunteer, check the hot-glue and soldering text and the battery cover, check parts and prices, check the toy-safety text, then set `Status: reviewed` in each header and rerun the linter.
 
 All data is synthetic.
+
+## Human verification status
+
+Nothing in this list is done yet. The repository stays private until a person completes it.
+
+- [ ] Build three real toys by the guide; the switch works and the toy still works without the jack.
+- [ ] A qualified person (electronics instructor) reviews the wiring text and the 4.5 V limit.
+- [ ] Check that the screening sheet rejects unsafe toys (lithium, coin cell, wall adapter).
+- [ ] Test the instructions with a novice volunteer; time the build; fix unclear steps.
+- [ ] Check hot-glue and soldering safety text; check the battery cover cannot open on its own (child safety).
+- [ ] Check the parts list prices and availability; check the parts are generic.
+- [ ] Review toy-safety text against ASTM F963-23 and CPSC rules; confirm the guide makes no compliance claim.
+- [ ] Set `Status: reviewed`, name, and date in each header; rerun the linter.
