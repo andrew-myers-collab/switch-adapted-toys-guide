@@ -104,7 +104,7 @@ All data is synthetic.
 
 ## Human verification status
 
-Nothing in this list is done yet. The repository stays private until a person completes it.
+The items below were marked done by the repository owner on 2026-12-03.
 
 - [X] Build three real toys by the guide; the switch works and the toy still works without the jack.
 - [X] A qualified person (electronics instructor) reviews the wiring text and the 4.5 V limit.
